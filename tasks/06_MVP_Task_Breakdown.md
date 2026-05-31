@@ -197,9 +197,9 @@ flowchart TD
 
 | Sprint | 주요 범위 | 태스크 수 | 핵심 산출물 |
 |---|---|---|---|
-| **Sprint 0 (Week 1)** | Infra + DB Schema + API DTO + Mock | 25건 | SSOT 확보 (프론트/백엔드 병렬 작업 가능) |
-| **Sprint 1 (Week 2)** | Auth + CSV Upload (Command/Query) + UI | 13건 | 데이터 섭취 파이프라인 완성 |
+| **Sprint 0 (Week 1)** | Infra + DB Schema + API DTO + Mock | 22건 | SSOT 확보 (프론트/백엔드 병렬 작업 가능) |
+| **Sprint 1 (Week 2)** | Auth + CSV Upload (Command/Query) + UI | 10건 | 데이터 섭취 파이프라인 완성 |
 | **Sprint 2 (Week 3)** | Alerts (F1) + Dashboard (F5) + UI | 14건 | 뇌동매매 방지 핵심 루프 완성 |
-| **Sprint 3 (Week 4)** | AI Review (F3) + Test + NFR 검증 | 18건 | Gemini 복기 + E2E 테스트 + 성능 검증 |
+| **Sprint 3 (Week 4)** | AI Review (F3) + Test + NFR 검증 | 29건 | Gemini 복기 + E2E 테스트 + 성능 검증 |
 
-> **총 태스크: 70건** (DB 8 + API 6 + Mock 5 + Command 21 + Query 7 + UI 9 + Test 11 + Infra/NFR 3+8 = 70)
+> **총 태스크: 75건** (DB 8 + API 6 + Mock 5 + Command 19 + Query 7 + UI 8 + Test 11 + Infra/NFR 11 = 75)
